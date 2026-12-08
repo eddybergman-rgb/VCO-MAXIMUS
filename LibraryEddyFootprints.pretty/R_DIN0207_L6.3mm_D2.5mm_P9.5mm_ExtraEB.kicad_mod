@@ -1,0 +1,168 @@
+(footprint "R_DIN0207_L6.3mm_D2.5mm_P9.5mm_ExtraEB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
+	(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
+	(property "Reference" "REF**"
+		(at 0 -2.37 0)
+		(layer "F.SilkS")
+		(uuid "f77622ff-aed1-4fc0-b2b3-f7a665de412d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_DIN0207_L6.3mm_D2.5mm_P9.5mm_ExtraEB"
+		(at 0 2.37 0)
+		(layer "F.Fab")
+		(uuid "8ded268c-cda9-4290-8ef1-dfbe4df6a14a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -5.08 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95947ecb-8066-4e19-bb84-36d1e4090ef5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -5.08 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31a57586-53ae-4bd7-b161-bbf6eb5d5285")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.58 0)
+		(end -3.27 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "150ebc60-7783-42aa-a7ba-4053ce4fe2b2")
+	)
+	(fp_line
+		(start 3.62 0)
+		(end 3.27 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "840392f5-73f6-47f8-8096-51b0a4ed904d")
+	)
+	(fp_rect
+		(start -3.27 -1.37)
+		(end 3.27 1.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "37a079dd-6484-48bf-a45a-b560901bbd9f")
+	)
+	(fp_rect
+		(start -6.13 -1.5)
+		(end 6.13 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c38d32e2-67ff-4c99-9505-57a290f2d2bc")
+	)
+	(fp_line
+		(start -5.08 0)
+		(end -3.15 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f55cb0f7-88f4-4cde-8a52-5f9107b318ac")
+	)
+	(fp_line
+		(start 5.08 0)
+		(end 3.15 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7dfc28fe-eb2d-43b7-a4d4-a2b48a2400dd")
+	)
+	(fp_rect
+		(start -3.15 -1.25)
+		(end 3.15 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5eb1fa93-304e-4b4e-b4f1-1d61339d75aa")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "015aa1df-aad0-4fc3-ba7e-45460804f380")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -4.78 0)
+		(size 2 2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d9ee0de9-aab6-450f-89e3-e2f3dbc140c9")
+	)
+	(pad "2" thru_hole circle
+		(at 4.82 0)
+		(size 2 2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ffc9d292-3c4d-4d67-8ff9-8d0484ed8550")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/Axial_04_1k_blue .step"
+		(offset
+			(xyz 0 0 1.5)
+		)
+		(scale
+			(xyz 0.95 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

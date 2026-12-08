@@ -1,0 +1,275 @@
+(footprint "Potmeter_Alpha_Rk097_Single_Upright"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+	(tags "potentiometer vertical 9mm single")
+	(property "Reference" "Pot**"
+		(at 0.01 -6.23 0)
+		(layer "F.SilkS")
+		(uuid "d679ebdd-b64c-454d-bc38-27660ac18603")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Potmeter_Alpha_Rk097_Single_Upright"
+		(at 0.01 9.8 0)
+		(layer "F.Fab")
+		(uuid "efd40514-75d0-4aef-a404-c5b9d79f866e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -5.73 -0.73 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8fc4e03b-ceb8-46e7-b719-950733e60aa7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -5.73 -0.73 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d17cab5-f85a-45eb-a2ca-19c1d404dfbe")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.88 6.62)
+		(end -4.88 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "363df780-8f39-465f-9159-905589e8fb28")
+	)
+	(fp_line
+		(start -4.87 -1.91)
+		(end -4.87 -4.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1b265aa6-5f01-4378-aad6-a7e8191d38a2")
+	)
+	(fp_line
+		(start -3.69 6.62)
+		(end -4.87 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "29670a4f-73f6-4224-920a-e98a9452fa78")
+	)
+	(fp_line
+		(start -0.79 6.62)
+		(end -1.32 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1625cc3-f23e-4250-a6e2-5e19aa670d4c")
+	)
+	(fp_line
+		(start 1.66 6.62)
+		(end 0.83 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23d62324-c110-4d7a-80fe-709b21c7c05b")
+	)
+	(fp_line
+		(start 4.87 -4.97)
+		(end -4.87 -4.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f74b752-5112-4729-bdc8-ddc274f38291")
+	)
+	(fp_line
+		(start 4.87 -1.91)
+		(end 4.87 -4.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a05beeba-9cca-4a6b-b66c-839d669ddbd3")
+	)
+	(fp_line
+		(start 4.87 6.62)
+		(end 3.38 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b98b46a1-29bf-468e-b52d-12736214a886")
+	)
+	(fp_line
+		(start 4.87 6.62)
+		(end 4.87 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7d47a842-328b-4e18-aa3b-6ccc31fa5cdb")
+	)
+	(fp_rect
+		(start -6.47 -5.36)
+		(end 6.53 8.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "984da5c6-90df-4384-a5eb-ae560ea96b75")
+	)
+	(fp_line
+		(start -4.75 6.5)
+		(end -4.75 -4.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8bd63cc1-8567-4b70-87ce-b95cfff485dc")
+	)
+	(fp_line
+		(start 4.75 -4.85)
+		(end -4.75 -4.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "526096e3-46c8-4b62-b6fd-d5572203c32f")
+	)
+	(fp_line
+		(start 4.75 6.5)
+		(end -4.75 6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7de896cb-287c-4f60-aa76-db12d66f42a0")
+	)
+	(fp_line
+		(start 4.75 6.5)
+		(end 4.75 -4.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c487def-3043-4ff5-af6d-1c93f39f5bf2")
+	)
+	(fp_circle
+		(center 0 0)
+		(end -3.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "db8dfb5e-cf00-4039-beae-ae80e31adfb7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.01 4.71 180)
+		(layer "F.Fab")
+		(uuid "1e096aa9-45a8-47ce-945c-b3dc928b4a48")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" thru_hole oval
+		(at -5.01 0.02 180)
+		(size 2.72 3.24)
+		(drill oval 1.1 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5817a701-7eeb-4fad-bd17-3245faacacad")
+	)
+	(pad "" thru_hole oval
+		(at 5.02 -0.01 180)
+		(size 2.72 3.24)
+		(drill oval 1.1 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "108308c1-5f8f-4099-bc02-4872c6be06a8")
+	)
+	(pad "1" thru_hole rect
+		(at -2.5 7.5 180)
+		(size 1.84 2.18)
+		(drill 1
+			(offset -0.02 0.07)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "af4bc1f6-e7a4-4a26-99b4-691c690b525e")
+	)
+	(pad "2" thru_hole circle
+		(at 0 7.5 180)
+		(size 2.0009 2.0009)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fe99032c-58f0-467d-b5cc-90c10336eae9")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 7.5 180)
+		(size 2.04245 2.04245)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8f8ca6ce-cdc6-4d05-a12e-f528a9615ec1")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Vertical Potentiometer 15mm Axis.step"
+		(offset
+			(xyz 0 0 10.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)

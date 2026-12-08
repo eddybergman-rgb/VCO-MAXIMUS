@@ -1,0 +1,125 @@
+(footprint "Cap_7.5mm_10mm_Double"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C, Axial series, Axial, Horizontal, pin pitch=7.5mm, length*diameter=3.8*2.6mm^2, http://www.vishay.com/docs/45231/arseries.pdf")
+	(tags "C Axial series Axial Horizontal pin pitch 7.5mm  length 3.8mm diameter 2.6mm")
+	(property "Reference" "REF**"
+		(at 0.33 -3 0)
+		(layer "F.SilkS")
+		(uuid "02e99be5-332d-494f-8f9d-74e0571b1e70")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Cap_7.5mm_10mm_Double"
+		(at -1.08 3.48 0)
+		(layer "F.Fab")
+		(uuid "2d588fe1-2279-42b4-bdbb-a44dfac3582d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed489f81-daeb-48d8-b239-5de622f588e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83091114-1944-4198-8ad2-8bed83544a85")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -6.67 -2.21)
+		(end 6.77 2.33)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "44c587cb-9617-4f54-b06c-33ba7d564d8f")
+	)
+	(fp_rect
+		(start -6.8 -2.27)
+		(end 6.88 2.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9196c041-fa76-4fb4-9310-e49b6798542b")
+	)
+	(fp_rect
+		(start -6.56 -2.05)
+		(end 6.66 2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "bf27d9de-28db-41b9-a1d1-6d222d95b822")
+	)
+	(pad "1" thru_hole circle
+		(at -4.97 0.04)
+		(size 1.901684 1.901684)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d56c9e3e-a65a-4321-99ee-8dfb6ffcffc9")
+	)
+	(pad "2" thru_hole circle
+		(at 2.53 0.04)
+		(size 1.840108 1.840108)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "78eec789-1cc8-48a8-a46f-3714752887bd")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0.04)
+		(size 1.840108 1.840108)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41b2a748-af07-4ee3-be91-5d6ebcce300a")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

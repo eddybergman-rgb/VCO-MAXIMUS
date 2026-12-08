@@ -1,0 +1,194 @@
+(footprint "AUDIO_SOCKET_3.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "Socket*"
+		(at 0.04 -5.61 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9521bd01-331d-4a99-a1c1-dd4945f20e7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "AUDIO_SOCKET_3.5mm"
+		(at -0.01 6.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "bcda2910-81f1-4817-9135-75b1d3382db1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0cf1a777-df85-4a13-bcc1-35692390996b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec241a4f-034d-40c6-a533-2001ec72e83f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 6.345 -0.74)
+		(end 5.415 -0.74)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "847ec7d8-0a0f-4561-b5ac-84f50a1a1efe")
+	)
+	(fp_line
+		(start 6.35 0.73)
+		(end 5.44 0.73)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "267795cf-bce1-455d-9aa5-c8e427b3eaf6")
+	)
+	(fp_rect
+		(start -5.26 -4.54)
+		(end 5.31 4.56)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "52f79228-cc66-4722-8038-96c13952e40c")
+	)
+	(fp_arc
+		(start 6.34 -0.74)
+		(mid 9.243515 -0.017886)
+		(end 6.34753 0.733858)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ac22d8a6-18ea-4bd1-9e2e-f2730e68c4d1")
+	)
+	(fp_rect
+		(start -5.29 -4.59)
+		(end 9.36 4.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "539a2139-3275-4276-b306-bd5691d7b3f5")
+	)
+	(fp_rect
+		(start -5.23 -4.48)
+		(end 5.27 4.52)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8280fd54-c285-42f0-bae1-f039394ce450")
+	)
+	(fp_circle
+		(center 0.581217 -0.000129)
+		(end 3.571217 -0.000129)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e2ee1d0b-d344-4fde-a011-99cbbcb24466")
+	)
+	(fp_circle
+		(center 0.581217 -0.000129)
+		(end 4.532654 0.010393)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0e00085b-0b63-4a23-9007-430be5a53530")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.02 0.02 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0f0b7472-4fd2-4fbf-858a-33d3a6f8549d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -4.24 0.01)
+		(size 1.8 2.8)
+		(drill oval 0.6 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "9917ae68-a5d5-495e-a80c-171d00c75cab")
+	)
+	(pad "2" thru_hole roundrect
+		(at 4.26 0.04)
+		(size 1.8 2.8)
+		(drill oval 0.6 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "fcbfebdd-7eed-47c4-80f5-2c6cbf00c3d0")
+	)
+	(pad "3" thru_hole circle
+		(at 7.65 0)
+		(size 2 2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fc07f8f2-df97-4186-8cd3-2561af0505f5")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Audio.3dshapes/PJ301M-12_Knurl_nut.step"
+		(offset
+			(xyz 0.9 0 0)
+		)
+		(scale
+			(xyz 1 1.025 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)

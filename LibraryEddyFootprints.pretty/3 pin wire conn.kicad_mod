@@ -1,0 +1,262 @@
+(footprint "3 pin wire conn"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Soldered wire connection, for 3 times 0.5 mm² wires, reinforced insulation, conductor diameter 0.9mm, outer diameter 2.3mm, size source Multi-Contact FLEXI-xV 0.50 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=11), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+	(tags "connector wire 0.5sqmm")
+	(property "Reference" "REF**"
+		(at 4.8 -2.35 0)
+		(layer "F.SilkS")
+		(uuid "b5f6c75d-35b4-4eed-a336-f8247f972418")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "3 pin wire conn"
+		(at 4.8 2.35 0)
+		(layer "F.Fab")
+		(uuid "f9e4128b-ed3d-4d16-beb3-725681fe5d6c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f370a5e6-7af9-4a65-9766-26a4e563c4d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78e9a8fa-6e15-4525-be77-d25136952b3b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -1.9 -1.65)
+		(end -1.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "515509f5-522b-4149-964d-41d76fae9a8d")
+	)
+	(fp_line
+		(start -1.9 1.65)
+		(end 1.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b13b25c8-8fb1-44ef-bd5c-22e6bbf55db2")
+	)
+	(fp_line
+		(start 1.9 -1.65)
+		(end -1.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "373eea82-29c4-4d4c-a9d4-706d3fe9621c")
+	)
+	(fp_line
+		(start 1.9 1.65)
+		(end 1.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "937f1239-f6b5-424f-acb3-812cc71db1b0")
+	)
+	(fp_line
+		(start 2.9 -1.65)
+		(end 2.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "efd18b51-75b2-4a37-a9d6-a80eaca47554")
+	)
+	(fp_line
+		(start 2.9 1.65)
+		(end 6.7 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2dbfc76f-97fb-4f0b-99b9-bbaf1fd539d6")
+	)
+	(fp_line
+		(start 6.7 -1.65)
+		(end 2.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "93bcd8a8-1e9e-4032-81e8-9f948233d1ab")
+	)
+	(fp_line
+		(start 6.7 1.65)
+		(end 6.7 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a6a911b7-cfea-40c5-a2d7-8d66dd4d3c6c")
+	)
+	(fp_line
+		(start 7.7 -1.65)
+		(end 7.7 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "962eb782-f353-437b-ade2-1e2faecccae6")
+	)
+	(fp_line
+		(start 7.7 1.65)
+		(end 11.5 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c4519dd8-7e15-477c-84ed-7bdbe4e85c20")
+	)
+	(fp_line
+		(start 11.5 -1.65)
+		(end 7.7 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f0f2ff09-58de-4a50-b6b8-6fcabd645f7e")
+	)
+	(fp_line
+		(start 11.5 1.65)
+		(end 11.5 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d93d0510-4097-4cf2-8d9a-7032358673f3")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.4 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5352fc43-c20c-4005-80a4-62f087a0018c")
+	)
+	(fp_circle
+		(center 4.8 0)
+		(end 6.2 0.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "409b0bca-bead-4785-98f7-fb79f579015b")
+	)
+	(fp_circle
+		(center 9.6 0)
+		(end 11.205179 0.069555)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b7c162ac-38ff-404d-b95c-19d01eac1037")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.8 0 90)
+		(layer "F.Fab")
+		(uuid "3513d43b-56ff-4a95-a466-7d2190ffcd9f")
+		(effects
+			(font
+				(size 0.57 0.57)
+				(thickness 0.09)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 3.359064 3.027888)
+		(drill 1.15
+			(offset 0.000415 0.006474)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.108696)
+		(uuid "c69de537-1cad-4ffb-8b67-9ecf2f3e2091")
+	)
+	(pad "2" thru_hole roundrect
+		(at 4.8 0)
+		(size 3.389353 3.020522)
+		(drill 1.15
+			(offset 0.005324 0.006482)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.0798777168)
+		(uuid "2880af4a-6993-4ed5-bd63-5414df6244d4")
+	)
+	(pad "3" thru_hole circle
+		(at 9.6 0)
+		(size 3.116664 3.116664)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dcaeee3c-c92c-4b8b-b95e-ad6259094385")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.8mm_D0.9mm_OD2.3mm.step"
+		(hide yes)
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

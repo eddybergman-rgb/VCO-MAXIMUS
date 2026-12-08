@@ -1,0 +1,128 @@
+(footprint "2pads_Jumpwire"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
+	(tags "C Disc series Radial pin pitch 5.00mm diameter 6mm width 2.5mm Capacitor")
+	(property "Reference" "REF**"
+		(at 3 2.3 0)
+		(layer "F.SilkS")
+		(uuid "21991b0f-b101-4610-b646-81266c17b465")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "2pads_Jumpwire"
+		(at 1.9 3.4 0)
+		(layer "F.Fab")
+		(uuid "acfd3937-b00c-4067-b42f-105247e1baba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "05f2002d-7fb5-4cf2-8cac-f69b3d333a75")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8df5dfb3-14ec-4f1e-be10-05e5c1719797")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_arc
+		(start 0 -1.7)
+		(mid 2.574392 -2.942057)
+		(end 5.167515 -1.739595)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a6321ab0-120c-43bd-a1ce-58b35145dfc3")
+	)
+	(fp_rect
+		(start -1.35 -1.5)
+		(end 6.35 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "beaab470-a09f-4cbe-b4cd-e11a8327b8a1")
+	)
+	(fp_rect
+		(start -1.2 -1.25)
+		(end 6.2 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f55dbe5f-6af4-4352-a474-8a0361455f56")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 0 0)
+		(layer "F.Fab")
+		(uuid "581e74dc-f01f-4bd7-806b-c45a0f61b38e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9699680f-cd5a-4c45-b487-039591187273")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 2.209072 2.209072)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a6eb28a7-b3e6-4b3f-87ff-c53a16935d3f")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Bridge_Pitch5.08mm_Drill0.7mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

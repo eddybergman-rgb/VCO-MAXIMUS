@@ -1,0 +1,200 @@
+(footprint "2 Pin switch conn"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Soldered wire connection, for 2 times 0.5 mm² wires, reinforced insulation, conductor diameter 0.9mm, outer diameter 2.3mm, size source Multi-Contact FLEXI-xV 0.50 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=11), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+	(tags "connector wire 0.5sqmm")
+	(property "Reference" "REF**"
+		(at 2.4 -2.35 0)
+		(layer "F.SilkS")
+		(uuid "9c7f8641-064c-4f7b-ab94-e98be06e7f93")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "2 Pin switch conn"
+		(at 2.4 2.35 0)
+		(layer "F.Fab")
+		(uuid "e700a51e-0419-41da-8546-7bf533c43f59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "374edc3c-17ca-47d1-926c-5cd237696571")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae019e35-c82e-4ac8-a110-85bf3102304e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -1.9 -1.65)
+		(end -1.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ee8a662a-8c43-405f-8e30-e879a22c56b2")
+	)
+	(fp_line
+		(start -1.9 1.65)
+		(end 1.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "040856ae-2478-4095-bcaa-2e2c1ee84aab")
+	)
+	(fp_line
+		(start 1.9 -1.65)
+		(end -1.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c3505f90-2222-4cfb-a226-a455f5386906")
+	)
+	(fp_line
+		(start 1.9 1.65)
+		(end 1.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "17beda16-ece4-4103-b630-e031dad68014")
+	)
+	(fp_line
+		(start 2.9 -1.65)
+		(end 2.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "71730c90-b393-4abf-b495-8cb6bd2ffa65")
+	)
+	(fp_line
+		(start 2.9 1.65)
+		(end 6.7 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e5dd0106-1bc1-46e1-8515-dc0638c7de69")
+	)
+	(fp_line
+		(start 6.7 -1.65)
+		(end 2.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "21942aee-a0ee-44fc-9daf-277bde5a2f9e")
+	)
+	(fp_line
+		(start 6.7 1.65)
+		(end 6.7 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8771e6b2-dd16-4b76-8271-aac1161b39c5")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.15 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8abcb64d-edd0-4e79-9d41-b9ded634e7c8")
+	)
+	(fp_circle
+		(center 4.8 0)
+		(end 5.95 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7463dfa4-aa0c-4192-b35e-f5288518e83d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.4 0 90)
+		(layer "F.Fab")
+		(uuid "0d6514ac-dc1a-4c94-bf35-28473275b009")
+		(effects
+			(font
+				(size 0.82 0.82)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 3.072108 2.99)
+		(drill 1.15
+			(offset -0.036054 -0.005)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.108696)
+		(uuid "517488c6-9289-4bb4-88fe-23cc3435d206")
+	)
+	(pad "2" thru_hole roundrect
+		(at 4.8 0)
+		(size 3.010504 3.010504)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.0830425736)
+		(uuid "7b8ae59f-f55e-4e3c-a567-7080906c6665")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

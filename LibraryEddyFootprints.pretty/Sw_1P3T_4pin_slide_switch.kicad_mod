@@ -1,0 +1,150 @@
+(footprint "Sw_1P3T_4pin_slide_switch"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.03 -7.35 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "077046d6-8c20-4838-b66f-735893fed72a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Sw_1P3T_4pin_slide_switch"
+		(at 0.01 17.58 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "369754dd-49f2-471a-b7d3-b65b4f822a72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -0.69 -0.05 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c02f526b-48e1-4696-ad67-924eef547d3e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.69 -0.05 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44b4d69b-8319-45ea-8dad-133ee7027cbe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.48 -6.42)
+		(end 3.52 16.32)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "67761bf4-32c5-4661-9b2e-a29387c8e02e")
+	)
+	(fp_rect
+		(start -3.38 -6.35)
+		(end 3.24 16.42)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "04772462-6a7d-4802-9491-2ec5ca1e2df7")
+	)
+	(fp_rect
+		(start -3.445 -6.4)
+		(end 3.465 16.22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8faaca9c-ecdc-4647-9697-def201f8f67b")
+	)
+	(fp_rect
+		(start -2.19 -3.27)
+		(end 2.25 13.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5b7ef82b-f398-41a2-9176-8f3441459818")
+	)
+	(pad "1" thru_hole roundrect
+		(at -0.04 -5.01)
+		(size 3 2)
+		(drill oval 1.7 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "97827af5-7532-4e28-84d0-d9ae2c3b70bd")
+	)
+	(pad "2" thru_hole roundrect
+		(at -0.04 -0.04)
+		(size 3 2)
+		(drill oval 1.7 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "a6577bfc-04ce-4e36-b2f0-66d716a41fdf")
+	)
+	(pad "3" thru_hole roundrect
+		(at -0.04 14.89)
+		(size 3 2)
+		(drill oval 1.7 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "04ab2a37-c74c-4522-b8bd-10df9ef27a21")
+	)
+	(pad "4" thru_hole roundrect
+		(at -0.04 4.93)
+		(size 3 2)
+		(drill oval 1.7 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "9d5b42e9-cc86-439c-9cee-4e68a8e31757")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Toggle_Switches/ss12d10.stp"
+		(offset
+			(xyz 0 -5 5)
+		)
+		(scale
+			(xyz 1 2.07 1)
+		)
+		(rotate
+			(xyz -0 -0 180)
+		)
+	)
+)

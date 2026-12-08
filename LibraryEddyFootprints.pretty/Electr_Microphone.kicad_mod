@@ -1,0 +1,119 @@
+(footprint "Electr_Microphone"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.38 -3.76 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "506fd418-f30f-487e-ac9b-5a1625675860")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Electr_Microphone"
+		(at 0.01 4.09 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "226c0bb8-2703-407a-bdb5-98cfc9e42362")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4747337-c709-47ca-a2b3-0a804cfb0782")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8bd8007d-e700-4d26-bc53-7436602425da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center 0.01 0.03)
+		(end 3.01 0.03)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "cd8df0ca-28ab-4b9b-a32a-db1996e5366f")
+	)
+	(fp_circle
+		(center 0.02 0)
+		(end 2.21 2.22)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d2452cc6-8fa9-496c-acf5-4149b4bd9236")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.01 0.03 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "054dfa7b-0706-4aca-b5db-13ec17b04556")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -1.01 0.03)
+		(size 1.5 1.5)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "465cf199-ce3e-484e-9cb6-4ef1eddd0525")
+	)
+	(pad "2" thru_hole circle
+		(at 0.99 0.04)
+		(size 1.5 1.5)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b0b5f5ae-2487-4b3e-962d-23818f683a9d")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/DIVERSE_COMPONENTS_Downloaded/Electret_Microphone_D6_P2,54.step"
+		(offset
+			(xyz 0 0 0.5)
+		)
+		(scale
+			(xyz 0.8 0.8 0.8)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

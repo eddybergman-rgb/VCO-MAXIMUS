@@ -1,0 +1,166 @@
+(footprint "Small_Cap_5mm_1uF-RED"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
+	(tags "C Disc series Radial pin pitch 5.00mm diameter 6mm width 2.5mm Capacitor")
+	(property "Reference" "REF**"
+		(at 0.02 -3.6 0)
+		(layer "F.SilkS")
+		(uuid "b25efe7a-99f6-4692-9bbb-ca71a228e8a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Small_Cap_5mm_1uF-RED"
+		(at 0.04 3.67 0)
+		(layer "F.Fab")
+		(uuid "46846a90-b5f3-4e25-b812-ad67c9c180da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -2.5 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f0ca7ca9-150a-4cca-9f14-9293d1a3816f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -2.5 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3252c2e4-823b-47ef-80bb-f2c9c026ea0e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.54 0.87)
+		(end -3.54 2.69)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23ae1fe8-4caa-4cdf-a26b-e384277adb5e")
+	)
+	(fp_line
+		(start -3.54 2.69)
+		(end 3.52 2.69)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf85b26a-17e2-4fc4-8bf7-cf819ae9c242")
+	)
+	(fp_line
+		(start -3.53 -2.68)
+		(end -3.53 -0.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a788baf5-4c2d-4503-ac89-b7ea4e9df20b")
+	)
+	(fp_line
+		(start -3.53 -2.68)
+		(end 3.52 -2.68)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bb619b7e-1dda-4c7c-9483-8ebb2c6553bd")
+	)
+	(fp_line
+		(start 3.52 -2.68)
+		(end 3.52 -0.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9515fcc-601a-4a57-b441-b07c0778f74c")
+	)
+	(fp_line
+		(start 3.52 0.85)
+		(end 3.52 2.69)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "84cc796d-3f46-47b4-b021-a6efeb73b278")
+	)
+	(fp_rect
+		(start -3.55 -2.69)
+		(end 3.55 2.72)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2091ad33-45ad-4ba4-987e-19a6757e3a37")
+	)
+	(fp_rect
+		(start -3.35 -2.48)
+		(end 3.38 2.52)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "07bc5abd-c8d3-49f1-956f-91f3a28e8555")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "979dfee0-15e3-436e-8eb6-6b5ed55764b7")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0a018bbc-9b4f-4f7d-914c-4f3509a058e2")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitors_Downloaded/MKS2 PCM5 W5.5 H11.5 L7.2.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

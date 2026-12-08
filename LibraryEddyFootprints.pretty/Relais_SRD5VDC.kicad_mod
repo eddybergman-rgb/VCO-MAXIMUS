@@ -1,0 +1,229 @@
+(footprint "Relais_SRD5VDC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REL**"
+		(at 0.28 -10.28 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f964cbeb-3999-4f53-9d6b-79b26a04f13a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SRD-Relais"
+		(at -0.01 11.08 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ff2078e5-9910-4779-9bc5-6e30076af645")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ddcd1dd8-9ccd-4c34-b4c1-ebe128dd5e11")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4491aa7-33a1-4dbe-9df5-df2d64a81f5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.02 -9.66)
+		(end 8.37 10.09)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1239d122-62fc-4149-ab6e-943b7404fcfb")
+	)
+	(fp_rect
+		(start -7.95 -9.58)
+		(end 8.29 10.03)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "262dcccc-07a3-4dcb-8ec4-9b96203214b5")
+	)
+	(fp_line
+		(start -5.97 -3.47)
+		(end -5.97 -4.38)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "af0d5964-2820-45b9-9598-dfeaf43983e5")
+	)
+	(fp_line
+		(start -4.08 -3.47)
+		(end -5.97 -3.47)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e2dcc616-c678-4a7c-a86a-fa920774d700")
+	)
+	(fp_line
+		(start -0.05 5.66)
+		(end -0.05 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "533d6bd8-b469-4a03-b97e-aabed15d1818")
+	)
+	(fp_line
+		(start -0.04 0)
+		(end 4.39 -3.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e9a4bb9f-4050-49ac-8fe1-97e20ad0b784")
+	)
+	(fp_line
+		(start 5.94 -4.44)
+		(end 5.94 -3.46)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5d4f774a-3f77-40dd-9687-cc3410e6717e")
+	)
+	(fp_line
+		(start 5.94 -3.46)
+		(end 4.27 -3.46)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "15b32322-37ba-4912-a1e8-afcc92c44810")
+	)
+	(fp_circle
+		(center -0.04 0)
+		(end 0.06 -0.01)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "10fd3a03-1176-4269-a3e9-99e35592d557")
+	)
+	(fp_text user "ON"
+		(at -4.02 -5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cfc6bcbf-f2e3-42c2-8d89-1bd0dbe44641")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "ON"
+		(at 2.2 -5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cd6d036e-abc4-409f-9888-a87693c9a38f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -6.01 6.23)
+		(size 2.54 2.54)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "84c5e3d5-3ed0-4f49-b508-394f7910f525")
+	)
+	(pad "2" thru_hole circle
+		(at 5.89 6.23)
+		(size 2.54 2.54)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b53ab97f-1df8-4de3-9f0c-65b6b67f83cc")
+	)
+	(pad "3" thru_hole circle
+		(at -6.01 -5.95)
+		(size 2.54 2.54)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e22903dd-db57-4046-a61d-431f7ecead0b")
+	)
+	(pad "4" thru_hole circle
+		(at -0.04 8.1)
+		(size 2.54 2.54)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "92153d2f-802f-49b0-a8dc-cb39e60ea57c")
+	)
+	(pad "5" thru_hole circle
+		(at 5.85 -6.08)
+		(size 2.54 2.54)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ff2e8889-0c58-45fc-b558-388c54522732")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/DIVERSE_COMPONENTS_Downloaded/Relais-SRD-05VDC-SL-C.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)

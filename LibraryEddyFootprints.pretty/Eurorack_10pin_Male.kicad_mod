@@ -1,0 +1,302 @@
+(footprint "Eurorack_10pin_Male"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x05, 2.54mm pitch, single row")
+	(tags "Through hole pin header THT 1x05 2.54mm single row")
+	(property "Reference" "EUR"
+		(at 0.875 -7.666485 0)
+		(layer "F.SilkS")
+		(uuid "b47fabec-dd6b-47b2-a914-427fbd667ebc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Eurorack_10pin_Male"
+		(at 1.375 7.833515 0)
+		(layer "F.Fab")
+		(uuid "8b9a44b3-ddc1-42bd-be53-0ea49ab1320a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -0.125 -5.166485 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06a06591-adaa-4ec7-a981-3c0fd6d29979")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.125 -5.166485 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "849b4d05-1421-4e94-9380-697d642a3d98")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.51733 -3.78335)
+		(end 4 -3.78335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d442ac52-5a9a-44ac-a210-3b398493d4fb")
+	)
+	(fp_line
+		(start -1.515713 -3.786305)
+		(end -1.508961 6.540133)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dabd95e5-2634-4fc2-9cb8-7d0b82aff2ef")
+	)
+	(fp_line
+		(start -1.515713 -3.786305)
+		(end -1.505 -6.546485)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2753703c-bd91-469b-9978-a2151cf8095b")
+	)
+	(fp_line
+		(start -1.508961 6.540133)
+		(end 3.979985 6.547554)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7adb8a71-7add-4375-b9a4-41ea94f83219")
+	)
+	(fp_line
+		(start -1.505 -6.546485)
+		(end 3.981038 -6.549894)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "58fd8401-a033-47f1-876d-17aef37e9a84")
+	)
+	(fp_line
+		(start 3.981038 -6.549894)
+		(end 3.979985 6.547554)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fba13a5e-a498-40a5-9ef4-892747284498")
+	)
+	(fp_line
+		(start -1.895 -6.936485)
+		(end -1.895 6.763515)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "31418a8f-2ec2-4418-b1a8-1e2810bd7155")
+	)
+	(fp_line
+		(start -1.895 6.763515)
+		(end 4.158561 6.767533)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6267f59d-4adb-40aa-821f-b737ce9ec03f")
+	)
+	(fp_line
+		(start 4.158561 -6.936485)
+		(end -1.895 -6.936485)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "afe06a7a-9716-4795-bcb2-ecc6e1c2ba3c")
+	)
+	(fp_line
+		(start 4.158561 6.767533)
+		(end 4.158561 -6.932467)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "77cde814-c990-4b02-a880-a3818fd87574")
+	)
+	(fp_line
+		(start -1.399488 6.36464)
+		(end -1.38267 -6.431799)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "24264a15-3398-4454-9d50-d25c97db3dcd")
+	)
+	(fp_line
+		(start -1.392681 -6.421787)
+		(end 3.875 -6.421787)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "52a7ceeb-bd3f-475d-a4ee-cb130a095bda")
+	)
+	(fp_line
+		(start 3.864396 -6.43371)
+		(end 3.875757 6.36464)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "957ab3ea-874b-48cf-9171-b0a66ae13643")
+	)
+	(fp_line
+		(start 3.870512 6.36464)
+		(end -1.399488 6.36464)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e45e2a1-0b5a-4e6a-ac97-4433ea961b25")
+	)
+	(fp_text user "Eurorack Powerheader"
+		(at -3 -1.5 90)
+		(layer "F.Fab")
+		(uuid "9d7a6aab-4c85-4a28-a71c-a6abc2e24100")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 -5.08)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1111111111)
+		(uuid "b09f28dc-bb4a-4f93-8ee2-71601eda8b3d")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -2.546485)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c55a9739-92f4-4c98-8634-7cd7ace3a78d")
+	)
+	(pad "3" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ce4f586a-941e-4011-bbb2-d6af785d22c6")
+	)
+	(pad "4" thru_hole circle
+		(at 0 2.533515)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fd3b7e9a-d63d-4208-93cc-017c3434c492")
+	)
+	(pad "5" thru_hole circle
+		(at 0 5.073515)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e05ad074-3a24-4f23-a06e-825566f711c0")
+	)
+	(pad "6" thru_hole circle
+		(at 2.54 5.073515)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9b2bf1db-f265-4609-995c-0fb4423313e9")
+	)
+	(pad "7" thru_hole circle
+		(at 2.54 2.533515)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2d071084-d2ec-4b47-9216-aa487b27ee7d")
+	)
+	(pad "8" thru_hole circle
+		(at 2.54 -0.006485)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9515be2e-4631-4422-aec2-2508aab55faa")
+	)
+	(pad "9" thru_hole circle
+		(at 2.54 -2.546485)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ccea7f06-3784-41ae-9ff9-71a6aa5299b7")
+	)
+	(pad "10" thru_hole roundrect
+		(at 2.54 -5.08)
+		(size 2 2)
+		(drill 1
+			(offset -0.008443 0.031219)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1111111111)
+		(uuid "aca65470-3575-4ac4-9939-65a3574e53f8")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"
+		(offset
+			(xyz -0.125 5.166485 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

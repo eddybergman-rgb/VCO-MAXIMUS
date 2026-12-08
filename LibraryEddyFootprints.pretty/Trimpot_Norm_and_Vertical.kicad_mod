@@ -1,0 +1,166 @@
+(footprint "Trimpot_Norm_and_Vertical"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Potentiometer, vertical, Vishay T73YP, http://www.vishay.com/docs/51016/t73.pdf")
+	(tags "Potentiometer vertical Vishay T73YP")
+	(property "Reference" "REF**"
+		(at -0.06 -7.46 0)
+		(layer "F.SilkS")
+		(uuid "c9ad605e-3ba6-4c45-ae1f-2f827a5814f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Trimpot_Norm_and_Vertical"
+		(at -0.06 2.74 0)
+		(layer "F.Fab")
+		(uuid "aec0be66-e197-4fff-b99f-90ecb6a48561")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68bce777-2ae4-4733-80f9-ca31a02daff5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86096b23-b38e-4ec6-86c9-0e1067211271")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.14 -6.65)
+		(end 4.14 1.66)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7aa9587a-4b4e-4eec-979f-29c939e23251")
+	)
+	(fp_rect
+		(start -4.23 -6.78)
+		(end 4.24 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "21231d94-61a6-4c05-a982-360420defe05")
+	)
+	(fp_rect
+		(start -4 -6.5)
+		(end 3.94 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "733c682c-d721-4669-bfe2-cfef61e4ff34")
+	)
+	(pad "1" thru_hole oval
+		(at 0.22 0.11)
+		(size 2.54 2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "79f66b55-065a-485d-88c9-e3b14de5c976")
+	)
+	(pad "1" thru_hole roundrect
+		(at 2.5 0)
+		(size 2.531263 2.481425)
+		(drill oval 0.5 1.2
+			(offset -0.00436 -0.014426)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "8ba7b1ac-e663-46a8-b2c2-67b3702da582")
+	)
+	(pad "2" thru_hole roundrect
+		(at -2.5 -2.5)
+		(size 2.531263 2.481425)
+		(drill oval 0.5 1.2
+			(offset -0.00436 -0.014426)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "8a7b79f0-5492-4f07-84b0-9a172e74cef6")
+	)
+	(pad "2" thru_hole oval
+		(at 0.2 -2.42)
+		(size 3 2)
+		(drill 0.8
+			(offset -0.5 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "aa175586-b413-4eb1-8198-2c3ad6f5d494")
+	)
+	(pad "3" thru_hole oval
+		(at 0.19 -4.95)
+		(size 2.54 2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "76f9ec12-665a-4d52-a33e-734ae314a6cf")
+	)
+	(pad "3" thru_hole roundrect
+		(at 2.5 -5)
+		(size 2.531263 2.481425)
+		(drill oval 0.5 1.2
+			(offset -0.00436 -0.014426)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "fa2fd6a8-2af6-4db2-b5ad-0da7a6429bcd")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Potmeters_downloaded/Potentiometer Blue.STEP"
+		(offset
+			(xyz 0.5 2.5 3.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

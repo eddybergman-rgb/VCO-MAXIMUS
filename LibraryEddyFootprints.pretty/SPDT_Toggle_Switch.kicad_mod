@@ -1,0 +1,112 @@
+(footprint "SPDT_Toggle_Switch"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.7 -7.1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "88569b6c-593c-49a9-b44a-25370ab7a226")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SPDT_Toggle_Switch"
+		(at 0 7.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fa1ba9e0-db6d-4046-8983-2730cc26d2d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 2.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9883beec-8c2f-4784-ab6f-a611ad2890a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 2.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e557a118-46e1-47c6-85e1-d6f67af5f577")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole roundrect
+		(at 0 -4.5)
+		(size 4 3)
+		(drill oval 2.3 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "b1f2b647-f4bb-419b-9621-8836ea5dee7c")
+	)
+	(pad "2" thru_hole roundrect
+		(at 0 0)
+		(size 4 3)
+		(drill oval 2.3 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "d36914dd-0663-42e9-9c89-f4dcf70662e0")
+	)
+	(pad "3" thru_hole roundrect
+		(at 0 4.5)
+		(size 4 3)
+		(drill oval 2.3 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "5df8d0b3-8fbb-4088-bb9d-e40429edf60e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Toggle_Switches/toggle_switch.step"
+		(hide yes)
+		(offset
+			(xyz 3.35 -6.25 0)
+		)
+		(scale
+			(xyz 0.95 0.8 0.9)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+	(model "${KICAD9_3DMODEL_DIR}/Toggle_Switches/Toggle_Switch_SPDT_PCB.step"
+		(offset
+			(xyz 0 4.5 0)
+		)
+		(scale
+			(xyz 0.96 0.96 0.96)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
