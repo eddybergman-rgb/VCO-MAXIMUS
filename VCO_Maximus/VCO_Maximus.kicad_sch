@@ -1,0 +1,180 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "73bdfaf2-c397-43fe-ab5e-901277e2874d")
+	(paper "User" 431.8 279.4)
+	(title_block
+		(title "VCO MAXIMUS")
+		(date "2026-11-12")
+		(rev "V1.0")
+		(company "WWW.EDDYBERGMAN.COM")
+		(comment 1 "A Thomas Henry design")
+	)
+	(lib_symbols)
+	(sheet
+		(at 36.322 76.454)
+		(size 89.154 21.336)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3f0758ab-b932-42c0-8191-ddc142ce6055")
+		(property "Sheetname" "VCO_Max_Control_Board"
+			(at 36.322 75.7424 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "vco_max_control_board.kicad_sch"
+			(at 36.322 98.3746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VCO_Maximus"
+				(path "/73bdfaf2-c397-43fe-ab5e-901277e2874d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.814 35.814)
+		(size 91.186 22.098)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6cc6e0d8-47bc-4f8b-a2ba-38777a05a4f3")
+		(property "Sheetname" "VCO_Max_Main_Circuit"
+			(at 35.814 35.1024 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "vco_max_main_circuit.kicad_sch"
+			(at 35.814 58.4966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VCO_Maximus"
+				(path "/73bdfaf2-c397-43fe-ab5e-901277e2874d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 37.084 119.634)
+		(size 90.932 20.828)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f7750725-1a76-4c19-be74-5fe3daf5b521")
+		(property "Sheetname" "VCO_Max_Pinheaders"
+			(at 37.084 118.9224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "vco_max_pinheaders.kicad_sch"
+			(at 37.084 141.0466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VCO_Maximus"
+				(path "/73bdfaf2-c397-43fe-ab5e-901277e2874d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "Schematic-sheet_EB.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WDMCvUVAFYfYyEA1TZqxSYJ8NlVRiNQ6yaAIXAEKgI+peLQyDZL/91AwQRaAFcAWwDjRz54
+				81j+lxqz/A4H52qbxJz8jZnfXNFwWVq78yEWXRKLhovaviV8/uh+AQAICEzQ37NSjcpQOLwZ0aQ6
+				l//lS16OIbPWVl69yRKf+YYKgIDg/Igy4QfiTyGNyE6cty0ynKVS6UyETtz/FjlnUr5PXrBJG/wn
+				yHN5243kV1eNRlNtVQA8WW5sX95naVKW6h/d1/xVq8u7XqRRBkns/d81b9cOyZsvmUvwxdqfvz8p
+				qm/uVXNqVY1ZFOMeXueJjz23bkPcf2+nMjicBmFH9X9jLjedr/lNKNxkm5RwJRRLTVveXThK6FKy
+				jOrwA7GD6ifvOJagpVZr1UYkXYXCXTKLTdE5TISLXl2t1SgWAYEBs2j1qlL3rNKssplGLa2q1jCn
+				jvmlVdUrWi3XEBn1ylaLXl69WhpFuPUiHIREfuZYKjBLKyayTSASBaLhbROP4xqVLKuoZTnIFuEe
+				HQMzQCx+j9vgHYCHoAFBZZyaGilIkgxjcESk5qobDBxCTxhGzce8cSeLGp6cJIuGh11PeLC4H/jW
+				ygJkZP3jo0MtyUjZK/UcoN4xxEB3RwiXea+xIIFlxxyqmVOWaYRklk12mUVu771/SopBTjCFEF4C
+				Ol8Pwl8wZjtU+7lVJDTq9CEszSfwDxP1oaz2EFqIyaxhRwDsIyj0oe/s5z4frjx+Y1wBdXLqtxMW
+				A2JWURCTK0szoHdXctKDyRvsp0SOdUs5Y6aP3oP6DGjokw+6ytI85LK93EdVN2morT8YEKI7pL+o
+				VPTKSRzw23e5jrVPkiKsYdHxr32f2qqGS5s4oNkqiamBao1xAA8N5x8P+JuU7QMXYKXMFl2ktSQt
+				FzNi6NmcMa9RoElL07Gz9A3DRdRGRhpAjUGvAg==|
+			)
+			(checksum "95D6FADF775E2FC42A030725FF80E1C9")
+		)
+	)
+)
